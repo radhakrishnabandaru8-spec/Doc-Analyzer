@@ -15,14 +15,10 @@ const AuthContext = createContext<AuthContextType | undefined>(undefined);
 
 export const AuthProvider: React.FC<{ children: React.ReactNode }> = ({ children }) => {
   const [user, setUser] = useState<UserProfile | null>(() => LocalStorageManager.getUser());
-  const [isLoggedIn, setIsLoggedIn] = useState<boolean>(() => {
-    const storedLoggedIn = localStorage.getItem('isLoggedIn');
-    if (storedLoggedIn === null) {
-      LocalStorageManager.setIsLoggedIn(true);
-      return true;
-    }
-    return storedLoggedIn === 'true';
-  });
+ const [isLoggedIn, setIsLoggedIn] = useState<boolean>(() => {
+  const storedLoggedIn = localStorage.getItem("isLoggedIn");
+  return storedLoggedIn === "true";
+});
 
   useEffect(() => {
     if (isLoggedIn && !user) {
