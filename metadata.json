@@ -1,0 +1,6 @@
+{
+  "name": "Doc Analyzer",
+  "description": "Production-grade Doc Analyzer SaaS powered by Gemini AI with complete LocalStorage persistence.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
